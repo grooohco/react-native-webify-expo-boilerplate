@@ -7,14 +7,14 @@
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
-    "compile:ui": "npx webify build -i ./src/components -o ./web/src/generated",
-    "web:dev": "npm run compile:ui && npm --prefix web run dev",
-    "web:build": "npm run compile:ui && npm --prefix web run build",
+    "compile:ui": "npx webify build -i ./src/components -o ./web/src/generated --runner",
+    "web:dev": "npm run compile:ui && node -e \"if(!require('fs').existsSync('web/node_modules'))require('child_process').execSync('npm --prefix web install',{stdio:'inherit'})\" && npm --prefix web run dev",
+    "web:build": "npm run compile:ui && node -e \"if(!require('fs').existsSync('web/node_modules'))require('child_process').execSync('npm --prefix web install',{stdio:'inherit'})\" && npm --prefix web run build",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@expo-google-fonts/parkinsans": "^0.4.2",
-    "@groooh/react-native-webify": "^0.2.2",
+    "@groooh/react-native-webify": "^0.2.3",
     "expo": "^58.1.4",
     "expo-font": "*",
     "expo-status-bar": "*",
