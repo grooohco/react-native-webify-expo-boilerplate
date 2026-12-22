@@ -1,0 +1,29 @@
+{
+  "name": "webify-expo-boilerplate",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "compile:ui": "npx webify build -i ./src/components -o ./web/src/generated",
+    "web:dev": "npm run compile:ui && npm --prefix web run dev",
+    "web:build": "npm run compile:ui && npm --prefix web run build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@expo-google-fonts/parkinsans": "^0.4.2",
+    "@groooh/react-native-webify": "^0.2.1",
+    "expo": "^58.1.4",
+    "expo-font": "*",
+    "expo-status-bar": "*",
+    "react": "^19.3.1",
+    "react-native": "0.89.1",
+    "react-native-svg": "^15.16.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.3",
+    "typescript": "^5.3.3"
+  }
+}
