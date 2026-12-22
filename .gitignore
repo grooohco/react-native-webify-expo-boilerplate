@@ -22,6 +22,7 @@ android/.cxx/
 android/*.iml
 android/app/*.iml
 android/**/*.keystore
+!android/app/debug.keystore
 android/**/*.jks
 
 # iOS

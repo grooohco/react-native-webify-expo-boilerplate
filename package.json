@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@expo-google-fonts/parkinsans": "^0.4.2",
-    "@groooh/react-native-webify": "^0.2.1",
+    "@groooh/react-native-webify": "^0.2.2",
     "expo": "^58.1.4",
     "expo-font": "*",
     "expo-status-bar": "*",
